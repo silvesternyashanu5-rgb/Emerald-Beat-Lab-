@@ -1,0 +1,6 @@
+{
+  "name": "Emerald Beat Lab",
+  "description": "Professional web beat making studio and DAW with multi-track arranger timeline, 808 synthesis, drum sequencing, automation lanes, and beat gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
